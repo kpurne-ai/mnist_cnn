@@ -168,18 +168,6 @@ The `data/data.py` module handles:
 - Add TensorBoard logging for training visualization
 - Implement early stopping
 
-## 📄 License
 
-This project is open source and available under the MIT License.
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to submit issues or pull requests to improve the project.
-
-## 📧 Contact
-
-For questions or feedback, please open an issue on the GitHub repository.
-
----
 
 **Repository:** [github.com/kpurne-ai/mnist_cnn](https://github.com/kpurne-ai/mnist_cnn)
